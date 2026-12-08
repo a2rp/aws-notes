@@ -1,4 +1,4 @@
-﻿# Chapter 086 - Follow the AWS Syllabus and Study Plan
+# Chapter 086 - Follow the AWS Syllabus and Study Plan
 
 ## Course map
 
@@ -102,7 +102,7 @@ You are ready to build a small AWS learning project when you can:
 - State RPO and RTO and explain how a restore is tested.
 - Investigate a finding or incident using evidence and a written process.
 
-## Final review exercises
+## Exercises
 
 ### Exercise 1: outline a secure request path
 
@@ -156,6 +156,13 @@ Next: Databases
 ```
 
 The program counts completed chapters and selects the first unfinished one. To use this with the full course, create one record per chapter and update its `done` value after you can explain the topic and solve its practice.
+
+## Key takeaways
+
+- Follow the learning path from cloud foundations through networking, services, security, operations, and architecture.
+- Attempt exercises before reviewing their answers, then modify each coding challenge.
+- Estimate cost and verify security, ownership, and recovery before using real resources.
+- Use the capstones to connect concepts and explain your design decisions.
 
 ## You have completed the course
 
