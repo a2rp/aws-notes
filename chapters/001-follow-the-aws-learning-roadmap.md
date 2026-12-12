@@ -122,3 +122,7 @@ The loop visits each topic once. The output marks every topic as not yet complet
 ## Key takeaways
 
 A good AWS learning path starts with foundational ideas, account safety, networking, and cost awareness. Then it builds toward compute, storage, data, application patterns, operations, and architecture. Tie each topic to a small project, practice actively, and understand the effect of every resource you create.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
