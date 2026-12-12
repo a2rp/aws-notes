@@ -113,3 +113,7 @@ The regular expression checks a text pattern. A real application should use an u
 
 Regions are geographic areas, AZs are isolated locations within a Region, and edge locations bring selected services closer to users. Choose locations based on user experience, data rules, service availability, resilience, cost, and operations. Multi-AZ resilience must include the full request path and its dependencies.
 
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
