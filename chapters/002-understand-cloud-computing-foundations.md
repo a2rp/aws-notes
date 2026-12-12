@@ -113,3 +113,7 @@ The dictionary stores a workload description as the key and its classification a
 ## Key takeaways
 
 Cloud computing provides network-accessible, measured resources that can be provisioned on demand and adjusted as needed. Understand the service model and responsibility boundary before choosing a product. Plan for permissions, limits, monitoring, and cost from the beginning.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
