@@ -74,3 +74,8 @@ The multiplication estimates container count from replica count. Real resource p
 ## Key takeaways
 
 EKS manages the Kubernetes control plane, but teams operate access, workloads, networking, nodes, add-ons, and upgrades. Understand Kubernetes objects and keep AWS IAM permissions distinct from in-cluster RBAC.
+
+## References
+
+- [What is Amazon EKS?](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)
+- [Amazon EKS User Guide](https://docs.aws.amazon.com/eks/latest/userguide/what-is-eks.html)

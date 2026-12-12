@@ -77,3 +77,8 @@ The example checks a few fields only. A real deployment review should validate t
 ## Key takeaways
 
 ECS runs containers using task definitions, tasks, and services. Choose Fargate or EC2 based on operations and workload needs. Keep task and execution roles separate, and monitor health, logs, scaling, and cost.
+
+## References
+
+- [Amazon ECS Developer Guide](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html)
+- [Amazon ECS task definitions](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_definitions.html)

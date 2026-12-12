@@ -94,3 +94,8 @@ This exact-match example does not parse path parameters. A real router must vali
 ## Key takeaways
 
 API Gateway provides managed API entry points and routes requests to backends. Configure authentication, authorization, validation, throttling, stages, and CORS for their distinct purposes. Protect the backend as well as the public API surface.
+
+## References
+
+- [Amazon API Gateway Developer Guide](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)
+- [Choosing an API type](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html)

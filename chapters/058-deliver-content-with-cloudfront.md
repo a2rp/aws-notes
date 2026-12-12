@@ -77,3 +77,8 @@ The ratio is hits divided by total requests. A real performance review also cons
 ## Key takeaways
 
 CloudFront caches content near users and retrieves misses from origins. Design cache keys and TTLs around content freshness. For private S3 content, use OAC and a restrictive bucket policy, then monitor delivery and cost.
+
+## References
+
+- [Amazon CloudFront Developer Guide](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html)
+- [How CloudFront delivers content](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/HowCloudFrontWorks.html)

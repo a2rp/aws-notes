@@ -94,3 +94,8 @@ The mapping suggests a data model, not a specific final product. A real choice s
 ## Key takeaways
 
 Choose a database from the data model and access patterns. Relational, key-value, document, graph, time-series, analytical, and cache systems solve different problems. Combining databases can be useful, but each one adds design and operational work.
+
+## References
+
+- [AWS purpose-built databases](https://aws.amazon.com/products/databases/)
+- [AWS Database Blog](https://aws.amazon.com/blogs/database/)

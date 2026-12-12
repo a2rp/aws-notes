@@ -89,3 +89,8 @@ The example returns a task description but does not actually send it to a queue.
 ## Key takeaways
 
 A serverless application combines managed APIs, functions, storage, databases, and event services. Design permissions, retries, idempotency, concurrency, monitoring, and cost controls across the entire request flow.
+
+## References
+
+- [AWS Serverless Developer Guide](https://docs.aws.amazon.com/serverless/latest/devguide/welcome.html)
+- [Designing Lambda applications](https://docs.aws.amazon.com/lambda/latest/dg/concepts-application-design.html)

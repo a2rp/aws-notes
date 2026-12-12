@@ -66,3 +66,8 @@ The function checks a single percentage. A real migration also accounts for DNS 
 ## Key takeaways
 
 Managed platforms simplify deployment but still create resources that need security, operations, and cost review. Elastic Beanstalk remains a managed application option. App Runner is closed to new customers, so new workloads should evaluate current alternatives and existing customers should plan migrations carefully.
+
+## References
+
+- [AWS App Runner Developer Guide](https://docs.aws.amazon.com/apprunner/latest/dg/what-is-apprunner.html)
+- [AWS Elastic Beanstalk Developer Guide](https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/Welcome.html)

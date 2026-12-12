@@ -79,3 +79,8 @@ The function represents one Choice step. A complete workflow would include retri
 ## Key takeaways
 
 Step Functions coordinates tasks and branches as a visible state machine. Use explicit retries and failure paths, keep state data appropriate, and make side-effecting tasks safe to repeat.
+
+## References
+
+- [AWS Step Functions Developer Guide](https://docs.aws.amazon.com/step-functions/latest/dg/welcome.html)
+- [Step Functions state machine concepts](https://docs.aws.amazon.com/step-functions/latest/dg/concepts-statemachines.html)

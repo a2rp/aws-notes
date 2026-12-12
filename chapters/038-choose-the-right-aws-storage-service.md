@@ -100,3 +100,8 @@ The function uses only access style and sharing. A real design also evaluates ca
 ## Key takeaways
 
 Choose storage by access pattern: block for disks, file for shared paths, and object for named objects. Then plan protection, retention, security, performance, and cost for each data set.
+
+## References
+
+- [AWS Storage services](https://aws.amazon.com/products/storage/)
+- [AWS Storage Blog](https://aws.amazon.com/blogs/storage/)

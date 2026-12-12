@@ -80,3 +80,8 @@ This creates a readable label. A production release should also record the image
 ## Key takeaways
 
 Containers package an application and its dependencies into images. ECR stores images under controlled access. Use trusted base images, avoid secrets in layers, scan images, and deploy an identified digest from a repeatable build.
+
+## References
+
+- [What is Amazon ECR?](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html)
+- [Amazon ECR User Guide](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html)

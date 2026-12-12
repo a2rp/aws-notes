@@ -86,3 +86,8 @@ The function checks two simple conditions. A real readiness check should also ve
 ## Key takeaways
 
 ACM can manage certificates for supported AWS services. Use DNS validation, preserve the validation record, request the certificate in the correct Region, and configure HTTPS across the complete path.
+
+## References
+
+- [What is AWS Certificate Manager?](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html)
+- [Request a public certificate](https://docs.aws.amazon.com/acm/latest/userguide/gs-acm-request-public.html)

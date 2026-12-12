@@ -89,3 +89,8 @@ This manifest makes a deployment traceable. A production pipeline should also re
 ## Key takeaways
 
 A container release moves from source to tested image, registry, task definition, and healthy service. Keep builds repeatable, credentials external, roles separate, and image digests recorded so releases can be audited and rolled back.
+
+## References
+
+- [Amazon ECS Developer Guide](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html)
+- [Amazon ECR User Guide](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html)

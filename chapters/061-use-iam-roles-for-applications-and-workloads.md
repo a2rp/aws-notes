@@ -78,3 +78,8 @@ This is a basic text check. A real policy review must understand wildcard placem
 ## Key takeaways
 
 Assign each workload a role with a narrow trust policy and permissions policy. Use temporary credentials, keep workload roles separate, and remove access when the workload no longer needs it.
+
+## References
+
+- [IAM roles](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles.html)
+- [Temporary security credentials](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_temp.html)

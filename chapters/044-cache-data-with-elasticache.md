@@ -104,3 +104,8 @@ The first call reads the database and fills the cache. The second call returns t
 ## Key takeaways
 
 Caching can reduce latency and database work, but cached data can be stale or missing. Design TTLs and invalidation deliberately, secure the network path, and measure both cache behavior and database impact.
+
+## References
+
+- [What is Amazon ElastiCache?](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html)
+- [Amazon ElastiCache User Guide](https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/WhatIs.html)

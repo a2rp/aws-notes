@@ -93,3 +93,8 @@ The example demonstrates the idea but a process restart clears the set. Producti
 ## Key takeaways
 
 Lambda runs event-driven functions while the provider manages servers. Configure a narrow execution role, safe event handling, timeouts, retries, concurrency, monitoring, and cost limits. Design for duplicate events and replaceable execution environments.
+
+## References
+
+- [AWS Lambda Developer Guide](https://docs.aws.amazon.com/lambda/latest/dg/welcome.html)
+- [Lambda programming model](https://docs.aws.amazon.com/lambda/latest/dg/concepts.html)

@@ -76,3 +76,8 @@ The example applies an arbitrary 60-day policy threshold. Choose a real interval
 ## Key takeaways
 
 Monitor database health, plan maintenance, control snapshots, and test restoration. Managed service operations reduce infrastructure work but do not remove the need for an accountable database owner.
+
+## References
+
+- [Backing up and restoring an Amazon RDS DB instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html)
+- [Maintaining a DB instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_UpgradeDBInstance.Maintenance.html)

@@ -96,3 +96,8 @@ The function creates predictable keys that can be queried together by member. A 
 ## Key takeaways
 
 DynamoDB data modeling starts with access patterns. Choose partition and sort keys that support those queries, add indexes deliberately, and understand capacity, consistency, and cost behavior.
+
+## References
+
+- [Introduction to Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Introduction.html)
+- [DynamoDB core components](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html)

@@ -81,3 +81,8 @@ The in-memory set is only a teaching aid because it is lost when the worker rest
 ## Key takeaways
 
 SQS buffers work between producers and consumers. Understand visibility timeouts, retries, deletion, ordering, deduplication, and DLQs. Design consumers for duplicate delivery and monitor queue age and failed work.
+
+## References
+
+- [Amazon SQS Developer Guide](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html)
+- [Amazon SQS standard queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/standard-queues.html)

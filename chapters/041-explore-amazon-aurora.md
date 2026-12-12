@@ -77,3 +77,8 @@ This example routes based on intent. A production application also considers tra
 ## Key takeaways
 
 Aurora is an RDS relational engine with cluster and endpoint concepts. Evaluate its compatibility and capacity model against workload needs, understand read consistency, and make the application resilient to failover and reconnection.
+
+## References
+
+- [Amazon Aurora User Guide](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/Welcome.html)
+- [Aurora concepts](https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/CHAP_AuroraOverview.html)

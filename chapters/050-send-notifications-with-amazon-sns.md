@@ -77,3 +77,8 @@ The helper checks each subscriber's event-type set. Real SNS subscriptions can u
 ## Key takeaways
 
 SNS distributes published messages to subscribers. Use it for fan-out, combine it with SQS for independent buffering, keep payloads minimal, and monitor both delivery and downstream processing.
+
+## References
+
+- [Amazon SNS Developer Guide](https://docs.aws.amazon.com/sns/latest/dg/welcome.html)
+- [Amazon SNS message delivery](https://docs.aws.amazon.com/sns/latest/dg/sns-message-delivery.html)

@@ -93,3 +93,8 @@ This checks two fields only. Real event patterns can match nested values, arrays
 ## Key takeaways
 
 EventBridge routes events using rules and targets, helping components communicate through events. Use precise patterns, least-privilege permissions, minimal payloads, idempotent consumers, and clear failure handling.
+
+## References
+
+- [What is Amazon EventBridge?](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-what-is.html)
+- [Event buses in Amazon EventBridge](https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-event-bus.html)

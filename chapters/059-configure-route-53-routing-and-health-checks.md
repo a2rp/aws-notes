@@ -79,3 +79,8 @@ The calculation normalizes weights to a percentage. This describes DNS response 
 ## Key takeaways
 
 Route 53 policies shape DNS answers using weights, latency, location, or health. DNS caching makes traffic splits approximate, and failover only helps when the recovery application and its data are ready.
+
+## References
+
+- [Amazon Route 53 routing policies](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html)
+- [Amazon Route 53 health checks](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/health-checks.html)

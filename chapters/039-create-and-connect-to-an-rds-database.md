@@ -95,3 +95,8 @@ The example verifies that required values exist but does not connect or print th
 ## Key takeaways
 
 RDS reduces database infrastructure work, but the application still needs careful network, identity, schema, encryption, backup, and cost design. Keep databases private, distinguish failover from read scaling, and test recovery and reconnection.
+
+## References
+
+- [Amazon RDS User Guide](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Welcome.html)
+- [Connecting to an Amazon RDS DB instance](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_CommonTasks.Connect.html)

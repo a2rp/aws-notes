@@ -84,3 +84,8 @@ The model supports querying reviews by book and date. A production design should
 ## Key takeaways
 
 Secondary indexes add query patterns but also storage and write work. Prefer queries over broad scans, choose projections carefully, and monitor capacity, hot keys, and throttling.
+
+## References
+
+- [Secondary indexes in DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html)
+- [DynamoDB read/write capacity modes](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/capacity-mode.html)

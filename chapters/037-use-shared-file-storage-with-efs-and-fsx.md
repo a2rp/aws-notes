@@ -74,3 +74,8 @@ The helper makes an initial distinction based on access pattern. Real selection 
 ## Key takeaways
 
 EFS and FSx provide managed file-system choices for shared directory-based workloads. Select a file system based on protocol and client requirements, then configure network access and file permissions separately.
+
+## References
+
+- [Amazon EFS User Guide](https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html)
+- [Amazon FSx for Windows File Server](https://docs.aws.amazon.com/fsx/latest/WindowsGuide/what-is.html)
