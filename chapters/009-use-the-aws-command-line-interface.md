@@ -128,3 +128,7 @@ The helper validates a simple profile label and returns a command string for ins
 ## Key takeaways
 
 The CLI makes AWS operations repeatable, but every command still uses an identity and can affect real resources. Prefer temporary sign-in flows, name the profile and Region, verify the identity, and read the operation help before making changes.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
