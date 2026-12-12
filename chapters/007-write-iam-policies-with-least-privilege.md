@@ -100,3 +100,7 @@ The program produces a JSON policy document. The permission is restricted to wri
 ## Key takeaways
 
 Policies describe actions, resources, effects, and optional conditions. Start from the workload's exact task and restrict access to the smallest useful scope. Review the complete authorization context and test changes before production use.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
