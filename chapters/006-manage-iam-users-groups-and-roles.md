@@ -103,3 +103,7 @@ The function maps a use case to a reasonable starting point. Real access design 
 ## Key takeaways
 
 Users represent long-lived identities, groups organize common permissions for users, and roles provide assumable identities with temporary sessions. Prefer named human access and roles for workloads. Always review both who can assume a role and what that role can do.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
