@@ -113,3 +113,7 @@ Each list item is a dictionary describing one control. The loop chooses a checke
 ## Key takeaways
 
 The provider protects the infrastructure it operates. Customers protect their identities, configurations, code, data, and workload choices. Responsibilities shift with the service, so document the boundary and assign an owner to every important control.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
