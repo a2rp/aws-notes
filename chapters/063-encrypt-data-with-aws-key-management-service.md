@@ -79,3 +79,8 @@ The example shows which values an application may need to retain. Never write yo
 ## Key takeaways
 
 KMS manages keys and key permissions. Envelope encryption uses a data key for bulk data and a KMS-protected copy for later recovery. Protect key policies and plan key lifecycle before encrypting important data.
+
+## References
+
+- [AWS Key Management Service Developer Guide](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html)
+- [AWS KMS concepts](https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html)

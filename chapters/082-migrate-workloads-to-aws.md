@@ -127,3 +127,8 @@ The example is intentionally simple. A real migration wave should not be chosen 
 - Prepare security, network, logging, backup, and operations before production migration.
 - Move workloads in tested waves with clear cutover and rollback criteria.
 - Validate data, user experience, security, performance, and cost after each move.
+
+## References
+
+- [AWS Migration Hub User Guide](https://docs.aws.amazon.com/migrationhub/latest/ug/what-is-migrationhub.html)
+- [AWS migration services](https://aws.amazon.com/cloud-migration/)

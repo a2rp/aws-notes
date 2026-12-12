@@ -118,3 +118,8 @@ The sample assumes every rate uses the same unit and observation window. A real 
 - Keep application and database changes compatible during transitions.
 - Define success signals, observation time, owner, and rollback before release.
 - Increase traffic only when evidence shows the new version is healthy.
+
+## References
+
+- [AWS CodeDeploy deployment configurations](https://docs.aws.amazon.com/codedeploy/latest/userguide/deployment-configurations.html)
+- [AWS Well-Architected Reliability Pillar](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html)

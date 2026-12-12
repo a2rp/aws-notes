@@ -119,3 +119,8 @@ The sample evaluates each period independently. Real alarms may require multiple
 - Good alerts represent meaningful customer or operational impact.
 - Dashboards display signals; alarms call for attention.
 - Test delivery, ownership, and response instructions to prevent alert fatigue.
+
+## References
+
+- [Using CloudWatch alarms](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/AlarmThatSendsEmail.html)
+- [CloudWatch dashboards](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html)

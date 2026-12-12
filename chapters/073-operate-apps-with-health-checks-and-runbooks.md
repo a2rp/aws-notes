@@ -130,3 +130,8 @@ The third case is ready because the dependency is optional for this service's co
 - Runbooks give responders tested steps, owners, and verification criteria.
 - Avoid reflexive restarts and untested changes during an incident.
 - Rehearse health checks, alerts, rollback, and recovery before launch.
+
+## References
+
+- [AWS Well-Architected Operational Excellence Pillar](https://docs.aws.amazon.com/wellarchitected/latest/operational-excellence-pillar/welcome.html)
+- [AWS Systems Manager Automation](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-automation.html)

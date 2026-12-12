@@ -114,3 +114,8 @@ The program compares durations and returns the key with the largest value. In a 
 - Traces complement metrics and logs by connecting a request path.
 - Sampling helps manage trace volume, and sensitive data should stay out of traces.
 - Use traces to locate a bottleneck, then confirm the fix with new telemetry.
+
+## References
+
+- [AWS X-Ray Developer Guide](https://docs.aws.amazon.com/xray/latest/devguide/aws-xray.html)
+- [X-Ray concepts](https://docs.aws.amazon.com/xray/latest/devguide/xray-concepts.html)

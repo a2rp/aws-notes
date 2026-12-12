@@ -128,3 +128,8 @@ The program handles a zero-request case to avoid division by zero. In a real das
 - Pair infrastructure measurements with user-facing service signals.
 - Use metrics that lead to a clear operational question or action.
 - Compare values with a baseline and avoid unnecessary high-cardinality dimensions.
+
+## References
+
+- [What is Amazon CloudWatch?](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html)
+- [CloudWatch metrics concepts](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch_concepts.html)

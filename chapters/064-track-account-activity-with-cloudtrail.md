@@ -69,3 +69,8 @@ The mapping is a teaching example. Actual event classification depends on the se
 ## Key takeaways
 
 CloudTrail helps investigate AWS account activity. Understand management and data events, configure trails for the needed retention, protect the log destination, and use CloudTrail alongside application logs and resource state.
+
+## References
+
+- [AWS CloudTrail User Guide](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html)
+- [CloudTrail event history](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html)

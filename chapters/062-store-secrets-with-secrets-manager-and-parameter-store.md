@@ -71,3 +71,8 @@ The custom `secret://` prefix is only a learning convention, not an AWS URI form
 ## Key takeaways
 
 Store credentials in a managed secret mechanism, grant narrow retrieval access, and plan rotation together with application behavior. Configuration values and secret values have different sensitivity and lifecycle needs.
+
+## References
+
+- [AWS Secrets Manager User Guide](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html)
+- [AWS Systems Manager Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html)

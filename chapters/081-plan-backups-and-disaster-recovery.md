@@ -113,3 +113,8 @@ A real backup monitor should use actual timestamps, account for backup completio
 - Backup and restore, pilot light, warm standby, and active/active have different cost and recovery tradeoffs.
 - Test restores regularly and measure actual recovery time.
 - A complete plan includes data, infrastructure, access, dependencies, people, and communication.
+
+## References
+
+- [AWS Backup Developer Guide](https://docs.aws.amazon.com/aws-backup/latest/devguide/whatisbackup.html)
+- [AWS Well-Architected Reliability Pillar](https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html)

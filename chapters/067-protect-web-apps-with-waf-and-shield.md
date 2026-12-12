@@ -134,3 +134,8 @@ The example checks the method and exact path. Real firewall policies need carefu
 - AWS Shield is designed to help protect supported resources from DDoS events.
 - Use layered protection, and keep authentication and authorization in the application.
 - Test changes and watch for false positives after deployment.
+
+## References
+
+- [What is AWS WAF?](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)
+- [AWS Shield Advanced overview](https://docs.aws.amazon.com/waf/latest/developerguide/ddos-overview.html)

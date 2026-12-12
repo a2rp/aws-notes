@@ -123,3 +123,8 @@ The values are fictional. The program demonstrates threshold logic only. Real co
 - Budgets alert on thresholds but do not guarantee a universal spending stop.
 - Investigate unusual cost changes by time, service, account, Region, and resource.
 - Give each alert an owner and a documented response.
+
+## References
+
+- [Managing your costs with AWS Budgets](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)
+- [AWS Budgets User Guide](https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html)

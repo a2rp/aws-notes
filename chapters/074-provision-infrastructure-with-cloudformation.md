@@ -134,3 +134,8 @@ The check helps illustrate how automated review can catch incomplete metadata be
 - Change sets help review a proposed update before applying it.
 - Updates may replace resources, and stack deletion can remove data.
 - Test templates, control drift, and protect important data before deployment.
+
+## References
+
+- [AWS CloudFormation User Guide](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)
+- [CloudFormation concepts](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cloudformation-overview.html)

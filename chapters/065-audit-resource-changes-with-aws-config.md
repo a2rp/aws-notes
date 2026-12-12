@@ -69,3 +69,8 @@ This summary counts a provided list. A real compliance report should retain rule
 ## Key takeaways
 
 AWS Config tracks resource configuration and evaluates it against rules. Pair it with activity logs for context, review exceptions, test remediation, and monitor recording and evaluation costs.
+
+## References
+
+- [What is AWS Config?](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html)
+- [AWS Config rules](https://docs.aws.amazon.com/config/latest/developerguide/evaluate-config.html)

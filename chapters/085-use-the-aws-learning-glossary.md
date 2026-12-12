@@ -162,3 +162,8 @@ The dictionary stores expected answers and the list stores learner responses. Tr
 - Metrics, logs, and traces answer different operational questions.
 - RPO describes data loss; RTO describes recovery time.
 - Revisit this glossary as you complete the capstones and study plan.
+
+## References
+
+- [AWS General Reference glossary](https://docs.aws.amazon.com/general/latest/gr/glos-chap.html)
+- [AWS Documentation](https://docs.aws.amazon.com/)

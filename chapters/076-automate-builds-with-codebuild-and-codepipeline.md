@@ -127,3 +127,8 @@ The program verifies ordering for a small list. A production pipeline should als
 - Build instructions and generated artifacts should be reviewed and restricted.
 - Use least-privilege roles and managed secret storage.
 - Add safeguards before production and verify deployment and rollback paths.
+
+## References
+
+- [AWS CodeBuild User Guide](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
+- [AWS CodePipeline User Guide](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)

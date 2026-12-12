@@ -120,3 +120,8 @@ The output intentionally says "Review candidate." CPU alone does not show memory
 - Check ownership and dependencies before removing resources.
 - Storage, compute, schedules, scaling, and data transfer all affect cost.
 - Verify actual savings and system health after every change.
+
+## References
+
+- [AWS Well-Architected Cost Optimization Pillar](https://docs.aws.amazon.com/wellarchitected/latest/cost-optimization-pillar/welcome.html)
+- [AWS Cost Management User Guide](https://docs.aws.amazon.com/cost-management/latest/userguide/what-is-costmanagement.html)

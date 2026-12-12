@@ -173,3 +173,8 @@ The server uses its own catalog price and rejects invalid quantities. A real ord
 - Combine validation, authorization, encryption, backups, and monitoring.
 - Automate tests and deployment, with a controlled production rollout.
 - Cost, recovery, and security decisions are part of application design.
+
+## References
+
+- [AWS Architecture Center](https://aws.amazon.com/architecture/)
+- [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/)

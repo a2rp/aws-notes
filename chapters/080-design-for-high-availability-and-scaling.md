@@ -103,3 +103,8 @@ This simplified calculation ignores processing speed, message arrival rate, star
 - Multiple Availability Zones can reduce zone-level risk.
 - Autoscaling needs relevant signals, safe limits, and readiness checks.
 - Multi-Region designs should match recovery requirements and operational capacity.
+
+## References
+
+- [Amazon EC2 Auto Scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html)
+- [Elastic Load Balancing](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html)

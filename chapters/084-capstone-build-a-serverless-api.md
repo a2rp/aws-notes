@@ -159,3 +159,8 @@ The example uses a local dictionary. A real API must verify its authorization to
 - Enforce ownership on every operation, not only during creation.
 - Keep execution roles narrow and logs free of credentials.
 - Test authorization, throttling, observability, recovery, and deployment before production.
+
+## References
+
+- [AWS Serverless Developer Guide](https://docs.aws.amazon.com/serverless/latest/devguide/welcome.html)
+- [Amazon API Gateway Developer Guide](https://docs.aws.amazon.com/apigateway/latest/developerguide/welcome.html)

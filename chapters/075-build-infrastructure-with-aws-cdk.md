@@ -132,3 +132,8 @@ The helper checks multiple required settings and returns every issue. In a real 
 - Synthesis produces CloudFormation templates that should be reviewed.
 - Reusable constructs encourage consistent patterns but can hide complexity.
 - Confirm account, Region, generated changes, security, and cost before deployment.
+
+## References
+
+- [AWS CDK v2 Developer Guide](https://docs.aws.amazon.com/cdk/v2/guide/home.html)
+- [AWS CDK examples](https://docs.aws.amazon.com/cdk/v2/guide/hello_world.html)

@@ -129,3 +129,8 @@ Structured records are easier to filter than inconsistent text. Add only the con
 - Structured fields and request IDs make searches more useful.
 - Protect log access, choose a retention period, and never log credentials.
 - Start every search with a clear troubleshooting question.
+
+## References
+
+- [Working with CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html)
+- [CloudWatch Logs Insights](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html)

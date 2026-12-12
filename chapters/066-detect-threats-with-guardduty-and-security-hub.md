@@ -150,3 +150,8 @@ The loop examines every record, compares its severity to the urgent set, and kee
 - A finding is a signal to investigate, not automatic proof of an incident.
 - Confirm ownership, gather evidence, contain carefully, and document decisions.
 - Monitoring works best when every finding has a clear owner and response path.
+
+## References
+
+- [What is Amazon GuardDuty?](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html)
+- [What is AWS Security Hub?](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)

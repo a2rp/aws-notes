@@ -157,3 +157,8 @@ Sorting events makes the sequence easier to understand. A real incident record s
 - Prepare owners, contacts, evidence handling, and approved containment actions in advance.
 - Investigate with evidence, contain carefully, recover from trusted sources, and document lessons.
 - Practice response procedures before an emergency.
+
+## References
+
+- [AWS Security Reference Architecture](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture/welcome.html)
+- [AWS Well-Architected Security Pillar](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html)

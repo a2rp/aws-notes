@@ -167,3 +167,7 @@ The program counts completed chapters and selects the first unfinished one. To u
 ## You have completed the course
 
 Finishing the notes gives you a foundation, not automatic production expertise. Keep practicing architecture decisions, review current service behavior before deployment, and learn from measured results in safe environments. Start with a small project, document what you build, and improve it one verified step at a time.
+## References
+
+- [AWS Skill Builder](https://skillbuilder.aws/)
+- [AWS Training and Certification](https://aws.amazon.com/training/)
