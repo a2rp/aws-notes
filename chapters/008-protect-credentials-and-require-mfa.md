@@ -100,3 +100,7 @@ The program searches for suspicious words and reports a line for human review. I
 ## Key takeaways
 
 Use named access, MFA, least privilege, and temporary credentials. Keep secrets out of source code and shared notes. If a credential is exposed, revoke it quickly and investigate possible use.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
