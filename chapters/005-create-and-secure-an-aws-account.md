@@ -111,3 +111,7 @@ The program loops through the recommendations and prints the ones whose values a
 ## Key takeaways
 
 Secure the root identity with a unique password and MFA, avoid routine root use, use named and limited access, and establish billing visibility before creating resources. An alert is useful, but active monitoring and cleanup are still required.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
