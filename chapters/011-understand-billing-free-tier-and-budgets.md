@@ -97,3 +97,7 @@ The formula multiplies each usage quantity by its pretend rate and adds the resu
 ## Key takeaways
 
 Identify cost dimensions before creating resources, use budgets and alerts as early warnings, and review charges regularly. Free offers and prices vary by account, service, Region, and time. A cleanup plan is part of cost control.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
