@@ -97,3 +97,8 @@ The function subtracts the prefix from the 32-bit IPv4 address width and raises 
 ## Key takeaways
 
 CIDR notation combines a network address with a prefix length. For IPv4, a smaller prefix means a larger block. Plan address ranges carefully, avoid overlap with connected networks, and account for platform-reserved addresses.
+
+## References
+
+- [IP addressing for VPCs and subnets](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-ip-addressing.html)
+- [RFC 1918 private IPv4 address allocation](https://datatracker.ietf.org/doc/html/rfc1918)

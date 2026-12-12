@@ -104,3 +104,8 @@ The program selects incomplete actions and prints their pillar and task. A real 
 ## Key takeaways
 
 Use the six pillars to ask consistent questions about a workload. Start with goals and constraints, gather evidence, prioritize risks, assign actions, and repeat the review as the system evolves.
+
+## References
+
+- [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/)
+- [AWS Well-Architected Tool](https://docs.aws.amazon.com/wellarchitected/latest/userguide/intro.html)

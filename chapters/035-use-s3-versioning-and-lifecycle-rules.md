@@ -77,3 +77,8 @@ The sum includes every listed version, not just the current one. A real cost est
 ## Key takeaways
 
 Versioning supports recovery from object changes, while lifecycle rules manage transitions and expiration. Together they need a deliberate retention plan, cost review, and tested restore procedure.
+
+## References
+
+- [Retaining multiple versions with S3 Versioning](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Versioning.html)
+- [Managing your storage lifecycle](https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lifecycle-mgmt.html)

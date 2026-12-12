@@ -92,3 +92,8 @@ The nested loops compare each pair once. A complete planner should also verify t
 ## Key takeaways
 
 A VPC is the foundation for a workload's network layout. Plan ranges, AZs, subnet roles, routes, and traffic controls before deploying compute or databases. Public reachability is a result of the whole network path, not a single setting.
+
+## References
+
+- [What is Amazon VPC?](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html)
+- [How Amazon VPC works](https://docs.aws.amazon.com/vpc/latest/userguide/how-it-works.html)

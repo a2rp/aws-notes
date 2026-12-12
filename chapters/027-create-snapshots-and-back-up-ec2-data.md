@@ -83,3 +83,8 @@ The loop checks each age against the policy threshold. A real backup monitor sho
 ## Key takeaways
 
 Snapshots create recovery points, but recovery requires a tested restore process. Set RPO, RTO, retention, access, and protection requirements, then test the full application recovery path.
+
+## References
+
+- [Amazon EBS snapshots](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-snapshots.html)
+- [Amazon Data Lifecycle Manager](https://docs.aws.amazon.com/ebs/latest/userguide/snapshot-lifecycle.html)

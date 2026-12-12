@@ -80,3 +80,8 @@ The mapping is a learning aid. Before using a placement group, verify instance c
 ## Key takeaways
 
 EC2 networking uses ENIs, IP addresses, security groups, and subnet routes. Placement groups influence physical placement for particular workloads. Select them for a clear reason and do not confuse placement strategy with a complete availability design.
+
+## References
+
+- [EC2 instance networking](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-network.html)
+- [Placement groups](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/placement-groups.html)

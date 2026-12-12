@@ -75,3 +75,8 @@ The program checks prefixes only. A real replication rule can include tags, stor
 ## Key takeaways
 
 Replication copies eligible object changes to another bucket, sometimes in another Region. It is asynchronous and needs versioning, permissions, monitoring, and cost planning. Protect the destination separately and test restoration instead of treating replication as the only backup.
+
+## References
+
+- [Replicating objects](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html)
+- [S3 replication requirements](https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication-requirements.html)

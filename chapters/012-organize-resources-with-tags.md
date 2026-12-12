@@ -106,3 +106,8 @@ The set difference finds required keys absent from the dictionary. A real taggin
 ## Key takeaways
 
 Tags give resources useful context for ownership, projects, environments, and lifecycle. Define a team standard and protect tags from sensitive content. Tags improve organization but do not replace permission or security controls.
+
+## References
+
+- [Tagging best practices](https://docs.aws.amazon.com/tag-editor/latest/userguide/best-practices-and-strats.html)
+- [AWS cost allocation tagging guidance](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/cost-alloc-tags.html)

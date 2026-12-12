@@ -88,3 +88,8 @@ The function maps simple needs to record types. It does not decide whether a rec
 ## Key takeaways
 
 DNS maps names to destinations, and Route 53 can host zones and route queries. TTL caching affects how quickly changes are seen. Health checks and failover records help with traffic direction but do not make the backup workload ready on their own.
+
+## References
+
+- [Amazon Route 53 Developer Guide](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/Welcome.html)
+- [Amazon Route 53 Resolver](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver.html)

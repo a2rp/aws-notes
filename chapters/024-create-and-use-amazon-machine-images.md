@@ -98,3 +98,8 @@ The filter requires the expected owner, architecture, and patch status. Real ima
 ## Key takeaways
 
 An AMI packages a launchable machine baseline. Verify its owner, contents, architecture, Region, and update status. Build and share images through a controlled workflow and keep secrets out of them.
+
+## References
+
+- [Amazon Machine Images](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)
+- [Create an EBS-backed AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/creating-an-ami-ebs.html)

@@ -78,3 +78,8 @@ The formula counts each pair once. This illustrates why a hub may simplify conne
 ## Key takeaways
 
 Endpoints provide private paths to supported services. Peering directly connects two non-overlapping VPCs but is not transitive. Transit Gateway provides a hub for larger connectivity designs. Review routes, permissions, security, service availability, and cost together.
+
+## References
+
+- [AWS PrivateLink and VPC endpoints](https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html)
+- [AWS Transit Gateway](https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html)

@@ -94,3 +94,8 @@ A wildcard principal does not always mean the resource is publicly reachable if 
 ## Key takeaways
 
 Keep buckets private by default, use Block Public Access and narrow policies, and review object ownership and ACL behavior. Test with the real intended identity and verify that private data is not accidentally exposed.
+
+## References
+
+- [Amazon S3 security best practices](https://docs.aws.amazon.com/AmazonS3/latest/userguide/security-best-practices.html)
+- [Amazon S3 bucket policies](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucket-policies.html)

@@ -113,3 +113,8 @@ The function collects matching CIDRs and chooses the one with the largest prefix
 ## Key takeaways
 
 Route tables decide where traffic is sent. Subnet associations determine which table is used, and the most specific matching destination is selected. Treat route edits as connectivity changes and verify the full path.
+
+## References
+
+- [Configure route tables](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html)
+- [Manage subnet route tables](https://docs.aws.amazon.com/vpc/latest/userguide/WorkWithRouteTables.html)

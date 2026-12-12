@@ -78,3 +78,8 @@ The rules illustrate a first decision. Real architecture selection also consider
 ## Key takeaways
 
 EC2 provides flexible virtual-machine control, containers package applications, functions run event-driven code, and managed platforms reduce some operational work. Choose based on workload needs and the responsibilities your team can operate.
+
+## References
+
+- [Amazon EC2 concepts](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)
+- [Amazon EC2 instance types](https://docs.aws.amazon.com/ec2/latest/instancetypes/instance-types.html)

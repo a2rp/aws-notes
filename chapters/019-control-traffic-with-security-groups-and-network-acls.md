@@ -80,3 +80,8 @@ The result is a review prompt, not proof that the rule is wrong. A public HTTPS 
 ## Key takeaways
 
 Security groups filter at the network-interface level and track connection state. Network ACLs filter at subnet level and are stateless. Use narrow rules, restrict sources, consider IPv6, and verify both directions of a network path.
+
+## References
+
+- [Security groups](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-security-groups.html)
+- [Network ACLs](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html)

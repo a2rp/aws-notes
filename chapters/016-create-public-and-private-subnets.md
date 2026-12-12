@@ -87,3 +87,8 @@ The program checks route text for an internet gateway target. It is a simplified
 ## Key takeaways
 
 Subnets divide a VPC range and each belongs to one AZ. Public and private describe routing patterns, not a complete security guarantee. Place only necessary components on public paths and plan private outbound connectivity carefully.
+
+## References
+
+- [Subnets for your VPC](https://docs.aws.amazon.com/vpc/latest/userguide/configure-subnets.html)
+- [Subnet route tables](https://docs.aws.amazon.com/vpc/latest/userguide/subnet-route-tables.html)

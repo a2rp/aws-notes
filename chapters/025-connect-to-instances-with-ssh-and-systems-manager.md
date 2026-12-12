@@ -89,3 +89,8 @@ The function chooses a starting path based on a few conditions. It does not veri
 ## Key takeaways
 
 Use controlled access and prefer managed sessions when they satisfy the operating requirements. If SSH is needed, restrict its source and protect keys. Troubleshoot identity, instance configuration, network reachability, and logs without broadening access unnecessarily.
+
+## References
+
+- [Connect to Linux instances](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html)
+- [AWS Systems Manager Session Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager.html)

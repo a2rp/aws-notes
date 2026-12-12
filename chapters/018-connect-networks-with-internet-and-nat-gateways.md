@@ -96,3 +96,8 @@ This boolean example highlights that all three conditions matter in the simplifi
 ## Key takeaways
 
 An IGW supports VPC internet connectivity. A NAT gateway gives private IPv4 workloads a controlled outbound path. Neither component replaces route planning, address configuration, security rules, monitoring, or cost review.
+
+## References
+
+- [Internet gateways](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Internet_Gateway.html)
+- [NAT gateways](https://docs.aws.amazon.com/vpc/latest/userguide/vpc-nat-gateway.html)

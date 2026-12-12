@@ -91,3 +91,8 @@ This demonstrates path-based routing logic. Real load balancer rules have priori
 ## Key takeaways
 
 Elastic Load Balancing provides managed entry points and distributes traffic across targets. Select a type based on protocol and routing requirements, configure listeners and target groups carefully, and restrict target access to trusted traffic sources.
+
+## References
+
+- [What is Elastic Load Balancing?](https://docs.aws.amazon.com/elasticloadbalancing/latest/userguide/what-is-load-balancing.html)
+- [Application Load Balancers](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)

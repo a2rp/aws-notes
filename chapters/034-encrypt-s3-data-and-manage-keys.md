@@ -86,3 +86,8 @@ The helper suggests areas to evaluate, not a final compliance decision. A real d
 ## Key takeaways
 
 S3 encrypts new objects at rest by default, and you can choose stronger key-control options when needed. Protect transport with TLS, restrict key use, and remember that changing defaults does not re-encrypt existing data.
+
+## References
+
+- [Using server-side encryption](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingEncryption.html)
+- [Protecting data in Amazon S3](https://docs.aws.amazon.com/AmazonS3/latest/userguide/DataDurability.html)

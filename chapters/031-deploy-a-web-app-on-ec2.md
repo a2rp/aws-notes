@@ -113,3 +113,8 @@ The function builds a simple HTML fragment. For a real web application, use a te
 ## Key takeaways
 
 A web deployment combines application files, a server, network paths, identity, and operations. Test locally, deploy with restricted access, check logs and health, and plan resilience and cleanup before relying on the service.
+
+## References
+
+- [Amazon EC2 getting started](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)
+- [Amazon EC2 user guide](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html)

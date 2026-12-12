@@ -100,3 +100,8 @@ The function checks two common planning risks. It is not a complete security rev
 ## Key takeaways
 
 An EC2 launch is a set of connected choices about image, capacity, networking, identity, storage, and cost. Confirm each choice before creating the resource, restrict access, and retain a cleanup plan.
+
+## References
+
+- [Launch an Amazon EC2 instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/LaunchingAndUsingInstances.html)
+- [Connect to your Linux instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/connect-to-linux-instance.html)

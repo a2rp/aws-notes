@@ -91,3 +91,8 @@ The estimate adds five months of growth to the starting size. Real capacity plan
 ## Key takeaways
 
 EBS is persistent block storage associated with an AZ. Plan capacity, performance, encryption, mount behavior, deletion, and backups before use. Verify device identity before any operation that could erase data.
+
+## References
+
+- [Amazon EBS volumes](https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes.html)
+- [Attach an EBS volume to an instance](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-attaching-volume.html)

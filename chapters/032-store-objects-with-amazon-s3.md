@@ -88,3 +88,8 @@ The helper normalizes leading and trailing slashes for this simple input. A real
 ## Key takeaways
 
 S3 stores objects identified by keys in buckets. Choose names carefully, keep access private by default, and plan encryption, versioning, lifecycle, retrieval, and cleanup according to the data's use.
+
+## References
+
+- [Amazon S3 User Guide](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html)
+- [Working with Amazon S3 buckets](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingBucket.html)

@@ -79,3 +79,8 @@ The helper clamps the proposed capacity to the configured range. A production sc
 ## Key takeaways
 
 Auto Scaling groups maintain a target fleet within configured limits and can replace unhealthy instances or respond to demand. Use launch templates, multi-AZ placement, suitable health checks, meaningful metrics, and budget-aware limits.
+
+## References
+
+- [Amazon EC2 Auto Scaling](https://docs.aws.amazon.com/autoscaling/ec2/userguide/what-is-amazon-ec2-auto-scaling.html)
+- [Create an Auto Scaling group](https://docs.aws.amazon.com/autoscaling/ec2/userguide/create-your-first-auto-scaling-group.html)
