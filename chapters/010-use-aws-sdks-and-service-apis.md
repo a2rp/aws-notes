@@ -100,3 +100,7 @@ The function safely defaults to an empty list and ignores malformed entries with
 ## Key takeaways
 
 SDKs help programs call AWS APIs using familiar language constructs. Credentials come from an external identity source, permissions are still required, and applications must handle errors, pagination, timeouts, and safe retries.
+
+## Further reading
+
+- [Official documentation](https://docs.aws.amazon.com/) - consult the primary documentation for this chapter topic and current details.
